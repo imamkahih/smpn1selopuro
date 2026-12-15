@@ -61,6 +61,8 @@ Hampir semua komponen adalah **server component**: tidak mengirim JavaScript ke 
 - Animasi muncul saat scroll memakai CSS murni (`animation-timeline: view()`, kelas `.reveal`), dan otomatis mati untuk `prefers-reduced-motion`.
 - Peta Google Maps tidak dimuat otomatis. Ukurannya sekitar 1 MB dan memasang cookie pihak ketiga.
 - `scroll-padding-top` menjaga judul section tidak tertutup header sticky.
+- Cahaya latar di hero & SPMB memakai `radial-gradient`, **bukan** `filter: blur()` pada elemen besar. Blur besar sempat membuat skor performa Lighthouse mobile turun ke 76 (TBT 1,27 detik). Pakai `backdrop-blur` hanya di header.
+- Hasil Lighthouse mobile (build produksi, 15 Des 2026): Performance 97–100, Accessibility 100, Best Practices 100, SEO 100.
 - Area sentuh minimal 44 px (`min-h-11`).
 
 ### Desain

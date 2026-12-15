@@ -10,9 +10,7 @@ export function Spmb() {
 
   return (
     <section id="spmb" aria-labelledby="spmb-judul" className="px-3 py-6 sm:px-6">
-      <div className="relative isolate overflow-hidden rounded-[2.5rem] bg-brand-900 py-16 sm:py-20">
-        <div aria-hidden className="absolute -top-24 -right-24 -z-10 size-96 rounded-full bg-brand-500/40 blur-3xl" />
-        <div aria-hidden className="absolute -bottom-32 -left-20 -z-10 size-96 rounded-full bg-aksen-400/20 blur-3xl" />
+      <div className="relative isolate overflow-hidden rounded-[2.5rem] bg-brand-900 bg-[radial-gradient(28rem_22rem_at_100%_0%,rgb(59_110_246/0.55),transparent_70%),radial-gradient(28rem_22rem_at_0%_100%,rgb(251_191_36/0.18),transparent_70%)] py-16 sm:py-20">
 
         <Container className="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center">
           <div>
@@ -52,7 +50,7 @@ export function Spmb() {
             </div>
           </div>
 
-          <div className="rounded-3xl border border-white/15 bg-white/5 p-6 backdrop-blur sm:p-8">
+          <div className="rounded-3xl border border-white/15 bg-white/5 p-6 sm:p-8">
             <h3 className="flex items-center gap-2 font-bold text-white">
               <CalendarDays aria-hidden className="size-5 text-aksen-300" /> Jadwal SPMB
             </h3>

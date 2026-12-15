@@ -18,10 +18,13 @@ export function Hero() {
 
   return (
     <section id="beranda" aria-labelledby="beranda-judul" className="relative isolate overflow-hidden">
-      {/* Latar: pola titik + cahaya gradasi lembut */}
+      {/* Latar: cahaya gradasi lembut + pola titik. Sengaja memakai radial-gradient,
+          bukan filter blur, karena blur besar sangat berat untuk HP murah. */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-[radial-gradient(40rem_28rem_at_95%_0%,rgb(147_184_253/0.35),transparent_70%),radial-gradient(30rem_24rem_at_0%_70%,rgb(252_211_77/0.22),transparent_70%)]"
+      />
       <div aria-hidden className="pola-titik absolute inset-0 -z-10 [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
-      <div aria-hidden className="absolute -top-40 -right-32 -z-10 size-[36rem] rounded-full bg-brand-300/30 blur-3xl" />
-      <div aria-hidden className="absolute top-60 -left-40 -z-10 size-[28rem] rounded-full bg-aksen-300/25 blur-3xl" />
 
       <Container className="grid items-center gap-12 pt-12 pb-16 sm:pt-16 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:pt-24 lg:pb-24">
         <div>
@@ -75,7 +78,7 @@ export function Hero() {
       <Container className="pb-16 sm:pb-20">
         <dl className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {angka.map((a) => (
-            <div key={a.label} className="reveal rounded-3xl border border-slate-200 bg-white/80 p-5 shadow-sm backdrop-blur sm:p-6">
+            <div key={a.label} className="reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
               <dt className="text-sm font-medium text-slate-500">{a.label}</dt>
               <dd className="mt-1 text-3xl font-extrabold tracking-tight text-brand-900 sm:text-4xl">{a.nilai}</dd>
             </div>

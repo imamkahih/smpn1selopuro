@@ -22,6 +22,7 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/), da
 - 2026-12-15: **SEO.** Judul & deskripsi halaman, data terstruktur sekolah (schema.org `MiddleSchool` dengan NPSN, alamat, koordinat), `sitemap.xml`, `robots.txt`, gambar pratinjau otomatis saat link dibagikan di WhatsApp/Facebook, favicon sementara.
 - 2026-12-15: **Analytics.** Umami siap dipasang (aktif setelah Website ID diisi). Klik tombol SPMB, telepon, email, WhatsApp, peta, dan media sosial tercatat.
 - 2026-12-15: **Aksesibilitas.** Link "Lewati ke konten", area sentuh minimal 44 px, teks alternatif untuk semua gambar, animasi otomatis mati untuk pengguna yang memilih "kurangi gerakan".
+- 2026-12-15: **Performa.** Skor Lighthouse mobile 97–100 untuk Performance dan 100 untuk Accessibility, Best Practices, serta SEO. Efek cahaya latar dibuat dengan gradasi ringan supaya tetap cepat di HP murah.
 - 2026-12-15: **Test otomatis.** 52 unit & component test (Vitest), termasuk pemeriksaan salah ketik data sekolah, plus test E2E di browser ukuran laptop & HP (Playwright + pemeriksaan aksesibilitas axe).
 - 2026-12-15: **CI GitHub Actions.** Lint, type-check, test, dan build berjalan otomatis setiap push.
 - 2026-12-15: **Siap deploy.** Panduan Vercel langkah demi langkah, `Dockerfile` untuk VPS + Coolify nanti, dan `.env.example`.
