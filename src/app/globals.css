@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Token desain. Ubah warna sekolah cukup di sini. Lihat docs/arsitektur.md */
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #eff5ff;
+  --color-brand-100: #dbe8fe;
+  --color-brand-200: #bfd5fe;
+  --color-brand-300: #93b8fd;
+  --color-brand-400: #6093fa;
+  --color-brand-500: #3b6ef6;
+  --color-brand-600: #2551eb;
+  --color-brand-700: #1d3ed8;
+  --color-brand-800: #1e35af;
+  --color-brand-900: #1e3a8a;
+  --color-brand-950: #142050;
+
+  --color-aksen-300: #fcd34d;
+  --color-aksen-400: #fbbf24;
+  --color-aksen-500: #f59e0b;
+  --color-aksen-600: #d97706;
+}
+
+html {
+  scroll-padding-top: 5rem; /* supaya judul tidak tertutup header saat lompat ke #anchor */
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+/* Animasi muncul saat di-scroll: CSS murni (tanpa JavaScript).
+   Browser yang belum mendukung, atau pengguna yang memilih "kurangi gerakan",
+   langsung melihat konten tanpa animasi. */
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: muncul linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+/* Pola titik halus untuk latar hero & placeholder foto */
+.pola-titik {
+  background-image: radial-gradient(circle at 1px 1px, rgb(30 58 138 / 0.12) 1px, transparent 0);
+  background-size: 22px 22px;
+}
